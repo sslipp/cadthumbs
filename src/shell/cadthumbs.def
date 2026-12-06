@@ -1,0 +1,19 @@
+LIBRARY cadthumbs
+EXPORTS
+    DllGetClassObject   PRIVATE
+    DllCanUnloadNow     PRIVATE
+    DllRegisterServer   PRIVATE
+    DllUnregisterServer PRIVATE
+    CadThumbsVersion
+    CadThumbsHasCadSupport
+    CadThumbsDefaultSettings
+    CadThumbsLoadSettings
+    CadThumbsSaveSettings
+    CadThumbsRenderFile
+    CadThumbsRenderMemory
+    CadThumbsRenderToPng
+    CadThumbsRegister
+    CadThumbsUnregister
+    CadThumbsRegisteredFormats
+    CadThumbsRegisteredElsewhere
+    CadThumbsClearThumbnailCache
